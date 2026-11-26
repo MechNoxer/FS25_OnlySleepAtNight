@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<l10n>
+  <texts>
+    <text name="ui_onlySleepAtNight_sectionHeader">
+      <nl>Alleen 's Nachts Slapen</nl>
+    </text>
+    <text name="ui_onlySleepAtNight_enabled">
+      <nl>Slapen Overdag Blokkeren</nl>
+    </text>
+    <text name="ui_onlySleepAtNight_startHour">
+      <nl>Dag Begint Om</nl>
+    </text>
+    <text name="ui_onlySleepAtNight_endHour">
+      <nl>Dag Eindigt Om</nl>
+    </text>
+    <text name="ui_onlySleepAtNight_blocked">
+      <nl>Je kunt alleen slapen tussen %s en %s.</nl>
+    </text>
+  </texts>
+</l10n>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<modDesc descVersion="110">
+    <author>MechNoxer</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Only Sleep At Night</en>
+        <de>Nur Nachts Schlafen</de>
+        <fr>Dormir Uniquement La Nuit</fr>
+        <nl>Alleen 's Nachts Slapen</nl>
+    </title>
+    <description>
+        <en><![CDATA[Blocks sleeping during the day. Admins can enable/disable the block and set the start/end hour of the day window from the in-game General Settings menu. Fully multiplayer compatible: only admins (host or master users) can change the setting, and it stays in sync for every connected player.]]></en>
+        <de><![CDATA[Verhindert das Schlafen tagsüber. Admins können die Sperre über das Menü "Allgemeine Einstellungen" im Spiel aktivieren/deaktivieren und die Start-/Endstunde des Tages festlegen. Vollständig mehrspielerfähig: Nur Admins (Host oder Master-User) können die Einstellung ändern, und sie bleibt für alle verbundenen Spieler synchron.]]></de>
+        <fr><![CDATA[Empêche de dormir pendant la journée. Les administrateurs peuvent activer/désactiver le blocage et définir l'heure de début/fin de la journée depuis le menu Paramètres généraux en jeu. Entièrement compatible multijoueur : seuls les administrateurs (hôte ou utilisateurs maîtres) peuvent modifier le réglage, qui reste synchronisé pour tous les joueurs connectés.]]></fr>
+        <nl><![CDATA[Blokkeert slapen overdag. Admins kunnen de blokkade in-/uitschakelen en het start-/einduur van de dag instellen via het in-game menu Algemene Instellingen. Volledig multiplayer-compatibel: alleen admins (host of master users) kunnen de instelling wijzigen, en deze blijft gesynchroniseerd voor alle verbonden spelers.]]></nl>
+    </description>
+
+    <iconFilename>icon_OnlySleepAtNight.dds</iconFilename>
+    <isSelectable>true</isSelectable>
+
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/OnlySleepAtNightSettingsEvent.lua" />
+        <sourceFile filename="scripts/OnlySleepAtNight.lua" />
+    </extraSourceFiles>
+
+    <l10n filenamePrefix="l10n/l10n"/>
+</modDesc>

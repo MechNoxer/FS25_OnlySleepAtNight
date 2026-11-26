@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<l10n>
+  <texts>
+    <text name="ui_onlySleepAtNight_sectionHeader">
+      <en>Only Sleep At Night</en>
+    </text>
+    <text name="ui_onlySleepAtNight_enabled">
+      <en>Block Daytime Sleep</en>
+    </text>
+    <text name="ui_onlySleepAtNight_startHour">
+      <en>Day Starts At</en>
+    </text>
+    <text name="ui_onlySleepAtNight_endHour">
+      <en>Day Ends At</en>
+    </text>
+    <text name="ui_onlySleepAtNight_blocked">
+      <en>You can only sleep between %s and %s.</en>
+    </text>
+  </texts>
+</l10n>

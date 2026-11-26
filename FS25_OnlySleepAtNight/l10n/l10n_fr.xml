@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<l10n>
+  <texts>
+    <text name="ui_onlySleepAtNight_sectionHeader">
+      <fr>Dormir Uniquement La Nuit</fr>
+    </text>
+    <text name="ui_onlySleepAtNight_enabled">
+      <fr>Bloquer Le Sommeil De Jour</fr>
+    </text>
+    <text name="ui_onlySleepAtNight_startHour">
+      <fr>Le Jour Commence À</fr>
+    </text>
+    <text name="ui_onlySleepAtNight_endHour">
+      <fr>Le Jour Se Termine À</fr>
+    </text>
+    <text name="ui_onlySleepAtNight_blocked">
+      <fr>Vous ne pouvez dormir qu'entre %s et %s.</fr>
+    </text>
+  </texts>
+</l10n>
